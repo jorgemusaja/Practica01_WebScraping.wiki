@@ -1,7 +1,9 @@
-Me formé en ciencias económicas en la universidad más antigua de esta parte del mundo, *Universidad Nacional Mayor de San Marcos - UNMSM (Perú)*.  
+Me formé en ciencias económicas en la universidad más antigua de esta parte del mundo, **Universidad Nacional Mayor de San Marcos - UNMSM (Perú)**.  
 
 Siempre he sido un asiduo admirador de las matemáticas, así que con el paso de los años, a pesar de mi formación de pre-grado siempre estuve interesado en la programación.
 
 He llevado algunos cursos de estadística dentro de mi formación de pre-grado, pero de manera más concienzuda me capacité en SPSS, luego Stata, R y últimamente estoy aprendiendo Python. 
 
-Actualmente trabajo en un órgano adscrito al Ministerio de Educación de mi país, donde mi actividad laboral está ligada estrechamente al análisis estadístico y manejo de bases de datos, elaboración de **dashboards** y un gran etcétera.
+Actualmente trabajo en un órgano adscrito al Ministerio de Educación de mi país, donde mi actividad laboral está ligada estrechamente al análisis estadístico y manejo de bases de datos, elaboración de *dashboards* y un gran etcétera.
+
+Luego de culminar el master en Data Science ansío poder empezar a dictar clases en alguna universidad, a tiempo parcial, claro; pues me ha despertado el interés en la docencia.
