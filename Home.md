@@ -10,9 +10,9 @@ Luego de culminar el master en Data Science ansío poder empezar a dictar clases
 
 
 Los archivos considerados en esta práctica 01 y repositorio son:
-09_Codigo.py: Código en Python 2.7 para el escrapeo de los datos.	
-10_Dataset.csv: El dataset generado.	
-PDF_de_Respuestas.Rmd: Un documento RMarkDown para general el PDF con las respuestas.	
-PDF_de_Respuestas.pdf: El PDF solicitado con las respuestas.	
-README.md: Una descripción general del repositorio. 	
-anillos.png: Una imagen considerada en el PDF de respuestas.	
+* 09_Codigo.py: Código en Python 2.7 para el escrapeo de los datos.  	
+* 10_Dataset.csv: El dataset generado.	  
+* PDF_de_Respuestas.Rmd: Un documento RMarkDown para general el PDF con las respuestas.	  
+* PDF_de_Respuestas.pdf: El PDF solicitado con las respuestas.	 
+* README.md: Una descripción general del repositorio. 	
+* anillos.png: Una imagen considerada en el PDF de respuestas.	
